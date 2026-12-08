@@ -1,0 +1,6 @@
+{
+  "name": "Sundial Science Lab",
+  "description": "An interactive science experiment for kids to order sundial steps, build a paper plate sundial, and explore shadows with a movable torch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
